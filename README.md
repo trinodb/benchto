@@ -64,7 +64,7 @@ benchmark:
 ```
 
 ### perf profiler
-To use async profiler one should add following configuration:
+To use perf profiler one should add following configuration:
 ```yaml
 benchmark:
     feature:
