@@ -7,7 +7,7 @@ services:
       - '5432:5432'
 
   benchto-graphite:
-    image: 'sitespeedio/graphite:0.9.14'
+    image: 'sitespeedio/graphite:1.1.10-5'
     ports:
       - '2003:2003'
       - '8088:80'
